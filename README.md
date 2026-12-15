@@ -1,2 +1,1 @@
-# one-world
-A Global Platform for Humanity, Knowledge and Unity
+https://docs.google.com/document/d/1fokWlLkxa_g1g4h4n9PVT61u-FPEZKQGpi58lbdnAmE/edi
